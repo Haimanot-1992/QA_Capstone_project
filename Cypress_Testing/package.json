@@ -1,0 +1,21 @@
+{
+  "name": "cypress_testing",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "dependencies": {
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4",
+    "mochawesome": "^7.1.3",
+    "xlsx": "^0.18.5"
+  }
+}
